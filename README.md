@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.freepik.com/free-vector/air-pollution-concept-illustration_114360-2233.jpg" width="700">
+  <img src="https://img.freepik.com/free-vector/air-pollution-concept-illustration_114360-2233.jpg" width="800">
 </p>
 
 # 🌍 Air Quality Data Analysis
@@ -223,6 +223,6 @@ Please consider giving it a **star ⭐ on GitHub**.
 
 ## 📊 GitHub Stats
 
-![GitHub stars](https://img.shields.io/github/stars/yourusername/air-quality-data-analysis)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/air-quality-data-analysis)
-![GitHub issues](https://img.shields.io/github/issues/yourusername/air-quality-data-analysis)
+![GitHub stars](https://img.shields.io/github/stars/vkumar11200311/air-quality-data-analysis)
+![GitHub forks](https://img.shields.io/github/forks/vkumar11200311/air-quality-data-analysis)
+![GitHub issues](https://img.shields.io/github/issues/vkumar11200311/air-quality-data-analysis)
