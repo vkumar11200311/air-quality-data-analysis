@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://img.freepik.com/free-vector/air-pollution-concept-illustration_114360-2233.jpg" width="700">
+</p>
 
 # 🌍 Air Quality Data Analysis
 
@@ -181,6 +184,17 @@ Some insights discovered during analysis:
 ✔ Moving averages reveal **long-term pollution patterns**
 
 ---
+## 📊 Example Output
+
+Top 5 Most Polluted Days
+
+| Date | AQI |
+|-----|-----|
+| 2023-11-10 | 310 |
+| 2023-11-12 | 295 |
+| 2023-11-14 | 288 |
+| 2023-11-15 | 276 |
+| 2023-11-18 | 270 |
 
 ## 📚 Skills Demonstrated
 
@@ -206,3 +220,9 @@ Aspiring **Data Analyst** building projects in Python, Pandas, and NumPy.
 ## ⭐ If you found this project useful
 
 Please consider giving it a **star ⭐ on GitHub**.
+
+## 📊 GitHub Stats
+
+![GitHub stars](https://img.shields.io/github/stars/yourusername/air-quality-data-analysis)
+![GitHub forks](https://img.shields.io/github/forks/yourusername/air-quality-data-analysis)
+![GitHub issues](https://img.shields.io/github/issues/yourusername/air-quality-data-analysis)
